@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="320" y2="240" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F6ED"/><stop offset="1" stop-color="#D5EBDF"/></linearGradient>
+  <linearGradient id="rose" x1="120" y1="30" x2="220" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#FFD0D6"/><stop offset="1" stop-color="#F49AAE"/></linearGradient>
+  <linearGradient id="violet" x1="60" y1="30" x2="160" y2="130" gradientUnits="userSpaceOnUse"><stop stop-color="#D7D9FF"/><stop offset="1" stop-color="#A7ACF3"/></linearGradient>
+  <linearGradient id="green" x1="80" y1="135" x2="160" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#E3F0D9"/><stop offset="1" stop-color="#A9CFB4"/></linearGradient>
+  <linearGradient id="gold" x1="160" y1="120" x2="245" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE7C4"/><stop offset="1" stop-color="#F3C788"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#3E6757" flood-opacity=".14"/></filter>
+  <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#8CB9A3" opacity=".29"/></pattern>
+</defs>
+<rect width="320" height="240" rx="30" fill="url(#bg)"/>
+<rect width="320" height="240" rx="30" fill="url(#dots)"/>
+<circle cx="160" cy="120" r="103" stroke="white" stroke-width="1.5" stroke-dasharray="3 6" opacity=".85"/>
+<g filter="url(#shadow)" stroke-width="31" stroke-linecap="round">
+  <path d="M172 50 A71 71 0 0 1 230 108" stroke="url(#rose)"/>
+  <path d="M230 132 A71 71 0 0 1 172 190" stroke="url(#gold)"/>
+  <path d="M148 190 A71 71 0 0 1 90 132" stroke="url(#green)"/>
+  <path d="M90 108 A71 71 0 0 1 148 50" stroke="url(#violet)"/>
+</g>
+<circle cx="160" cy="120" r="36" fill="#fff" filter="url(#shadow)"/>
+<path d="M160 100c-5 10-15 18-15 26a15 15 0 0 0 30 0c0-8-10-16-15-26Z" fill="#F5A0A9"/>
+<path d="M151 128c0 4 3 7 7 8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M257 45v18m-9-9h18M66 187v12m-6-6h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="54" cy="76" r="5" fill="#fff" opacity=".9"/><circle cx="264" cy="167" r="4" fill="#fff" opacity=".9"/>
+</svg>
